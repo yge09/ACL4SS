@@ -33,6 +33,11 @@ DOMAIN-SUFFIX,aiplatform.googleapis.com
 DOMAIN-SUFFIX,geller-pa.googleapis.com
 DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
+DOMAIN-SUFFIX,assistant-s3-pa.googleapis.com
+DOMAIN-SUFFIX,footprints-pa.googleapis.com
+DOMAIN-SUFFIX,phenotype-pa.googleapis.com
+DOMAIN-SUFFIX,jnn-pa.googleapis.com
+DOMAIN-SUFFIX,play-fe.googleapis.com
 DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com
 DOMAIN-SUFFIX,waa-pa.clients6.google.com
 DOMAIN-SUFFIX,clients6.google.com
@@ -41,6 +46,7 @@ DOMAIN-SUFFIX,clients6.google.com
 DOMAIN,accounts.google.com
 DOMAIN,accounts.youtube.com
 DOMAIN,myaccount.google.com
+DOMAIN,android.clients.google.com
 DOMAIN,ogs.google.com
 DOMAIN,oauth2.googleapis.com
 DOMAIN,www.googleapis.com
@@ -53,7 +59,7 @@ DOMAIN,ssl.gstatic.com
 DOMAIN-SUFFIX,recaptcha.net
 DOMAIN-SUFFIX,recaptcha.google.com
 
-# --- Antigravity 桌面端全平台进程兜底 ---
+# --- Antigravity / Gemini 跨平台进程兜底 (Windows / macOS / Linux / Android) ---
 PROCESS-NAME,Antigravity
 PROCESS-NAME,Antigravity.exe
 PROCESS-NAME,language_server
@@ -62,3 +68,4 @@ PROCESS-NAME,language_server_windows_x64.exe
 PROCESS-NAME,language_server_macos_arm
 PROCESS-NAME,language_server_macos_x64
 PROCESS-NAME,language_server_linux_x64
+PROCESS-NAME,com.google.android.apps.bard

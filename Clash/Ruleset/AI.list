@@ -88,7 +88,15 @@ DOMAIN-SUFFIX,bolt.new
 DOMAIN-SUFFIX,lovable.dev
 DOMAIN-SUFFIX,dify.ai
 
-# --- AI 登录鉴权 / 人机验证 / 风控检测 / 支付校验 ---
+# --- Apple Intelligence / Siri ChatGPT (iOS / macOS) ---
+DOMAIN,apple-relay.apple.com
+DOMAIN,apple-relay.cloudflare.com
+DOMAIN,apple-relay.fastly-edge.com
+DOMAIN,cp4.cloudflare.com
+DOMAIN,guzzoni.apple.com
+DOMAIN,gspe1-ssl.ls.apple.com
+
+# --- AI 登录鉴权 / 人机验证 / 移动端设备完整性检测 / 支付校验 ---
 DOMAIN,openai-api.arkoselabs.com
 DOMAIN-SUFFIX,client-api.arkoselabs.com
 DOMAIN-SUFFIX,arkoselabs.com
@@ -104,6 +112,11 @@ DOMAIN-SUFFIX,clerk.accounts.dev
 DOMAIN-SUFFIX,identrust.com
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,stripecdn.com
+DOMAIN,api.revenuecat.com
+DOMAIN,playintegrity.googleapis.com
+DOMAIN,firebaseappcheck.googleapis.com
+DOMAIN,firebaseinstallations.googleapis.com
+DOMAIN,firebaseremoteconfig.googleapis.com
 DOMAIN-SUFFIX,api.statsig.com
 DOMAIN-SUFFIX,events.statsigapi.net
 DOMAIN-SUFFIX,statsigapi.net
@@ -118,3 +131,7 @@ DOMAIN-SUFFIX,observeit.net
 DOMAIN,browser-intake-datadoghq.com
 DOMAIN,cdn.usefathom.com
 DOMAIN,static.cloudflareinsights.com
+
+# --- Android 原生 AI App 进程兜底 ---
+PROCESS-NAME,com.openai.chatgpt
+PROCESS-NAME,com.anthropic.claude
