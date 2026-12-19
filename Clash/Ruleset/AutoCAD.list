@@ -1,0 +1,30 @@
+# 内容：AutoCAD / Autodesk 官网、授权、云服务与桌面端进程（全球直连）
+
+# --- Autodesk / AutoCAD 核心域名 ---
+DOMAIN-SUFFIX,autodesk.com
+DOMAIN-SUFFIX,autodesk.com.cn
+DOMAIN-SUFFIX,autodesk.net
+DOMAIN-SUFFIX,autodesk.org
+DOMAIN-SUFFIX,autodesk360.com
+DOMAIN-SUFFIX,autodeskcloud.com
+DOMAIN-SUFFIX,autodeskusercontent.com
+DOMAIN-SUFFIX,autodesklicense.com
+DOMAIN-SUFFIX,autodeskfeedback.com
+DOMAIN-SUFFIX,autodeskresearch.com
+DOMAIN-SUFFIX,autocad.com
+DOMAIN-SUFFIX,autocad360.com
+DOMAIN-SUFFIX,autocadws.com
+DOMAIN-SUFFIX,adsk.io
+DOMAIN-SUFFIX,bim360.com
+DOMAIN-SUFFIX,bim360dm.com
+
+# --- AutoCAD / Autodesk 桌面端进程兜底 (Windows / macOS) ---
+PROCESS-NAME,acad.exe
+PROCESS-NAME,acadlt.exe
+PROCESS-NAME,AutoCAD
+PROCESS-NAME,AdskLicensingService.exe
+PROCESS-NAME,AdskLicensingAgent.exe
+PROCESS-NAME,AdskIdentityManager.exe
+PROCESS-NAME,AdskAccessServiceHost.exe
+PROCESS-NAME,AdskAccessUIHost.exe
+PROCESS-NAME,AdAppMgrSvc.exe
