@@ -68,6 +68,9 @@ DOMAIN-SUFFIX,jetbrains.ai
 DOMAIN-SUFFIX,augmentcode.com
 
 # --- 其他主流 AI 平台 ---
+DOMAIN-SUFFIX,notebooklm.google
+DOMAIN-SUFFIX,notebooklm.google.com
+DOMAIN-KEYWORD,notebooklm
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,pplx.ai
 DOMAIN-SUFFIX,meta.ai
