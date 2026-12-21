@@ -47,20 +47,36 @@ DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com
 DOMAIN-SUFFIX,waa-pa.clients6.google.com
 DOMAIN-SUFFIX,clients6.google.com
 
-# --- Google 登录鉴权 / 地区与人机风控检测（确保与 AI 节点同区） ---
-DOMAIN,accounts.google.com
-DOMAIN,accounts.youtube.com
-DOMAIN,myaccount.google.com
+# --- Google 登录鉴权 / 地区与 Cookie 校验 / 订阅权益 / 人机风控（确保与 AI 节点同区） ---
+DOMAIN,google.com
+DOMAIN,www.google.com
+DOMAIN-SUFFIX,accounts.google.com
+DOMAIN-SUFFIX,accounts.youtube.com
+DOMAIN-SUFFIX,myaccount.google.com
+DOMAIN-SUFFIX,consent.google.com
+DOMAIN-SUFFIX,policies.google.com
+DOMAIN-SUFFIX,one.google.com
+DOMAIN-SUFFIX,pay.google.com
+DOMAIN-SUFFIX,payments.google.com
+DOMAIN-SUFFIX,play.google.com
+DOMAIN-SUFFIX,id.google.com
+DOMAIN-SUFFIX,docs.google.com
+DOMAIN-SUFFIX,drive.google.com
 DOMAIN,android.clients.google.com
 DOMAIN,ogs.google.com
 DOMAIN,oauth2.googleapis.com
 DOMAIN,www.googleapis.com
 DOMAIN,play.googleapis.com
 DOMAIN-SUFFIX,apis.google.com
+DOMAIN-SUFFIX,clients.google.com
+DOMAIN-SUFFIX,clients6.google.com
 DOMAIN-SUFFIX,people-pa.googleapis.com
+DOMAIN-SUFFIX,firebaselogging-pa.googleapis.com
+DOMAIN-SUFFIX,optimizationguide-pa.googleapis.com
 DOMAIN-SUFFIX,signaler-pa.clients6.google.com
-DOMAIN,www.gstatic.com
-DOMAIN,ssl.gstatic.com
+DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,withgoogle.com
 DOMAIN-SUFFIX,recaptcha.net
 DOMAIN-SUFFIX,recaptcha.google.com
 
